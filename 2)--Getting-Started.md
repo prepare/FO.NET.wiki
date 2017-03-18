@@ -9,10 +9,10 @@ Integrating FO.NET into your project is simply a matter of adding a reference to
 
 More detailed documentation can be found below:
 
-Section 1: Hello World! Example
-Section 2: The FonetDriver Class
-Section 3: Configuring PDF Options
-Section 4: Font Support
+* Section 1: Hello World! Example
+* Section 2: The FonetDriver Class
+* Section 3: Configuring PDF Options
+* Section 4: Font Support
 Section 5: Error Handling
 
 _Last edited Jan 31, 2009 at 12:46 PM by griffm, version 3_
