@@ -20,3 +20,5 @@ Major Features
 * PDF compression to further reduce PDF document sizes
 * PDF encryption and protection mechanisms
 * Single assembly for simple integration with any .NET project
+
+_Last edited Jan 31, 2009 at 1:25 PM by griffm, version 6_
